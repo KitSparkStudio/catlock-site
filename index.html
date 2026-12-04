@@ -356,6 +356,7 @@
         <a href="#features" data-i18n="nav_features">Features</a>
         <a href="#support" data-i18n="nav_support">Support</a>
         <a href="#privacy" data-i18n="nav_privacy">Privacy</a>
+        <a href="#disclaimer" data-i18n="nav_disclaimer">Disclaimer</a>
         <select id="langSelect" class="lang-select" aria-label="Language">
           <option value="zh-CN">简体中文</option>
           <option value="zh-TW">繁體中文</option>
@@ -476,7 +477,7 @@
       <div class="card">
         <p style="margin-bottom:18px;">
           <strong data-i18n="contact_label">Contact Email:</strong>
-          <a href="mailto:kitspark.studio@gmail.com">kitspark.studio@gmail.com</a>
+          <a href="mailto:kitspark.support@gmail.com">kitspark.support@gmail.com</a>
         </p>
         <div class="faq-item">
           <h4 data-i18n="faq1_q">1. Does CatLock require complicated system permissions?</h4>
@@ -504,16 +505,30 @@
         </ul>
       </div>
     </section>
+
+    <section id="disclaimer">
+      <h2><span class="dot-orange"></span><span data-i18n="disclaimer_title">Disclaimer</span></h2>
+      <div class="privacy-box">
+        <ul>
+          <li data-i18n="disc_b1">"As Is" &amp; No Warranty: CatLock is provided on an "as is" and "as available" basis without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose, or uninterrupted/error-free operation.</li>
+          <li data-i18n="disc_b2">macOS Sandbox &amp; Hardware Key Limits: To comply with Apple Mac App Store sandbox security rules, CatLock only intercepts regular keyboard and trackpad input. It cannot intercept the power button, Touch ID, force restart, brightness/volume, or other low-level system hardware keys, and does not replace human supervision of pets or devices.</li>
+          <li data-i18n="disc_b3">Device Cleaning &amp; Pet Physical Safety: When using pure-black Screen Clean mode to wipe your display or keyboard, follow Apple's official hardware cleaning guidelines (avoid liquid ingress and corrosive solvents). KitSpark Studio is not liable for hardware damage, data loss, or unintended actions caused by improper cleaning, liquid spills, or pets stepping on or chewing devices.</li>
+          <li data-i18n="disc_b4">Limitation of Liability: To the maximum extent permitted by applicable law, the developer is not liable for any indirect, incidental, or consequential damages (including loss of unsaved work, accidental message sends, or business interruption). In any event, the developer's total cumulative liability shall not exceed the total amount you actually paid for in-app purchases of this app.</li>
+          <li data-i18n="disc_b5">In-App Purchases &amp; Apple Standard Terms: All in-app purchase transactions, charges, and refunds are handled exclusively by the Apple App Store and governed by Apple's policies. This software is also subject to Apple's Standard End User License Agreement (Standard EULA).</li>
+          <li data-i18n="disc_b6">Intellectual Property &amp; Updates: CatLock's icons, interface, effects, and copy are owned by KitSpark Studio. The developer reserves the right to update the software and this disclaimer at any time; updates are published directly on this page. Contact: kitspark.support@gmail.com.</li>
+        </ul>
+      </div>
+    </section>
   </main>
 
   <footer>
-    <div class="container">© 2026 KitSpark Studio · CatLock &amp; Clean · <a href="mailto:kitspark.studio@gmail.com">kitspark.studio@gmail.com</a></div>
+    <div class="container">© 2026 KitSpark Studio · CatLock · <a href="#disclaimer" data-i18n="nav_disclaimer">Disclaimer</a> · <a href="mailto:kitspark.support@gmail.com">kitspark.support@gmail.com</a></div>
   </footer>
 
   <script>
     const i18n = {
       "zh-CN": {
-        nav_demo: "互动演示", nav_features: "核心功能", nav_support: "技术支持", nav_privacy: "隐私政策",
+        nav_demo: "互动演示", nav_features: "核心功能", nav_support: "技术支持", nav_privacy: "隐私政策", nav_disclaimer: "免责声明",
         hero_pill: "macOS 原生菜单栏工具 · 沙盒安全合规 · 支持 9 国语言",
         hero_desc: "由 KitSpark Studio 出品。一键锁死 Mac 键盘与触控板，防主子乱踩、纯黑擦屏、看剧零遮挡，支持 6 款皮肤 × 5 阶进化特效与 SSR 战报。",
         cta_try: "在线试玩 5 阶特效", cta_support: "技术支持与隐私政策",
@@ -538,10 +553,17 @@
         priv_intro: "KitSpark Studio 高度重视您的隐私。《CatLock》100% 在您的 Mac 本地离线运行，无任何后端服务器、统计代码或第三方追踪 SDK。",
         priv_b1: "沙盒合规输入拦截：仅在您主动开启锁定时于前台安全覆盖窗口内拦截键鼠误触。",
         priv_b2: "绝不记录或上传按键：您的任何按键内容绝不会写入硬盘、形成日志或通过网络传输；踩踏次数统计仅保留在临时内存中，关闭即销毁。",
-        priv_b3: "应用内购买：所有支付均由 Apple StoreKit 官方安全处理，我们无法获取或存储您的任何付款信息。"
+        priv_b3: "应用内购买：所有支付均由 Apple StoreKit 官方安全处理，我们无法获取或存储您的任何付款信息。",
+        disclaimer_title: "免责声明",
+        disc_b1: "按“现状”提供（\"As Is\"）与无担保：CatLock 按“现状”及“现有可用性”提供，不作任何明示或暗示担保，包括但不限于适销性、特定用途适用性，或不间断、无错误运行的担保。",
+        disc_b2: "macOS 沙盒与系统硬件键限制：为遵守 Apple Mac App Store 沙盒安全规范，CatLock 仅拦截常规键盘与触控板输入，无法拦截电源键、Touch ID、强制重启、亮度/音量等系统底层硬件功能键，亦不替代人工看护宠物或设备。",
+        disc_b3: "设备清洁与宠物物理安全免责：使用纯黑擦屏模式清洁屏幕或键盘时，用户应遵循 Apple 官方硬件清洁指南（防止液体渗入或使用腐蚀性溶剂）。因清洁不当、液体泼溅、宠物踩踏或啃咬造成的硬件损坏、数据丢失或误操作，KitSpark Studio 不承担责任。",
+        disc_b4: "责任限制（Limitation of Liability）：在适用法律允许的最大范围内，开发者不对任何间接、附带或后果性损失承担责任（包括但不限于未保存工作丢失、误触发送信息、业务中断等）。在任何情况下，开发者的累计赔偿责任不超过用户实际向本应用支付的内购费用总额。",
+        disc_b5: "应用内购买与 Apple 标准条款：所有内购交易、扣款与退款均由 Apple App Store 统一处理并受 Apple 政策约束。本软件同时适用 Apple 标准最终用户许可协议（Standard EULA）。",
+        disc_b6: "知识产权与条款更新：CatLock 的图标、界面、特效与文案归 KitSpark Studio 所有。开发者保留随时更新软件与本声明的权利，更新后直接发布于本页。联系邮箱：kitspark.support@gmail.com。"
       },
       "zh-TW": {
-        nav_demo: "互動體驗", nav_features: "核心功能", nav_support: "技術支援", nav_privacy: "隱私權政策",
+        nav_demo: "互動體驗", nav_features: "核心功能", nav_support: "技術支援", nav_privacy: "隱私權政策", nav_disclaimer: "免責聲明",
         hero_pill: "macOS 原生選單列工具 · 沙盒安全合規 · 支援 9 國語言",
         hero_desc: "由 KitSpark Studio 打造。一鍵鎖定 Mac 鍵盤與觸控板，防貓咪誤踩、純黑擦螢幕、追劇零遮擋，支援 6 款造型 × 5 階進化特效。",
         cta_try: "線上試玩 5 階特效", cta_support: "技術支援與隱私權",
@@ -566,10 +588,17 @@
         priv_intro: "KitSpark Studio 高度重視您的隱私。《CatLock》100% 於您的 Mac 本機離線運行，無任何後端伺服器或第三方追蹤 SDK。",
         priv_b1: "沙盒合規輸入攔截：僅於您主動開啟鎖定時在安全前景視窗內攔截誤觸。",
         priv_b2: "絕不記錄或上傳按鍵：任何按鍵內容絕不寫入硬碟、記錄日誌或透過網路傳輸；統計僅暫存於記憶體中。",
-        priv_b3: "App 內購買：所有交易皆由 Apple StoreKit 官方安全處理，我們無法取得或儲存您的付款資訊。"
+        priv_b3: "App 內購買：所有交易皆由 Apple StoreKit 官方安全處理，我們無法取得或儲存您的付款資訊。",
+        disclaimer_title: "免責聲明",
+        disc_b1: "按「現況」提供（\"As Is\"）與無擔保：CatLock 按「現況」及「現有可用性」提供，不作任何明示或暗示擔保，包括但不限於適銷性、特定用途適用性，或不中斷、無錯誤運行的擔保。",
+        disc_b2: "macOS 沙盒與系統硬體鍵限制：為遵守 Apple Mac App Store 沙盒安全規範，CatLock 僅攔截一般鍵盤與觸控板輸入，無法攔截電源鍵、Touch ID、強制重新啟動、亮度／音量等系統底層硬體功能鍵，亦不取代人工看護寵物或裝置。",
+        disc_b3: "裝置清潔與寵物物理安全免責：使用純黑擦螢幕模式清潔螢幕或鍵盤時，使用者應遵循 Apple 官方硬體清潔指南（防止液體滲入或使用腐蝕性溶劑）。因清潔不當、液體潑濺、寵物踩踏或啃咬造成的硬體損壞、資料遺失或誤操作，KitSpark Studio 不承擔責任。",
+        disc_b4: "責任限制（Limitation of Liability）：在適用法律允許的最大範圍內，開發者不對任何間接、附帶或衍生性損失承擔責任（包括但不限於未儲存工作遺失、誤觸傳送訊息、業務中斷等）。在任何情況下，開發者的累計賠償責任不超過使用者實際向本應用程式支付的內購費用總額。",
+        disc_b5: "App 內購買與 Apple 標準條款：所有內購交易、扣款與退款均由 Apple App Store 統一處理並受 Apple 政策約束。本軟體同時適用 Apple 標準最終使用者授權合約（Standard EULA）。",
+        disc_b6: "智慧財產權與條款更新：CatLock 的圖示、介面、特效與文案歸 KitSpark Studio 所有。開發者保留隨時更新軟體與本聲明的權利，更新後直接發布於本頁。聯絡信箱：kitspark.support@gmail.com。"
       },
       "en": {
-        nav_demo: "Live Demo", nav_features: "Features", nav_support: "Support", nav_privacy: "Privacy",
+        nav_demo: "Live Demo", nav_features: "Features", nav_support: "Support", nav_privacy: "Privacy", nav_disclaimer: "Disclaimer",
         hero_pill: "macOS Native Utility · Sandbox Safe · 9 Languages",
         hero_desc: "Built by KitSpark Studio. Lock your Mac keyboard and trackpad in one click with 6 skins × 5 evolving VFX stages and an SSR 200+ overload card.",
         cta_try: "Try 5-Stage Demo", cta_support: "Support & Privacy",
@@ -594,10 +623,17 @@
         priv_intro: "KitSpark Studio respects your privacy. CatLock runs 100% offline on your Mac with zero servers, zero analytics, and zero tracking SDKs.",
         priv_b1: "Sandbox-Compliant Input Lock: Key and click blocking occurs strictly inside the active lock overlay window.",
         priv_b2: "No Keylogging or Data Collection: Keystrokes are never saved to disk or sent over any network.",
-        priv_b3: "In-App Purchases: Processed securely by Apple StoreKit. We never access or store your payment information."
+        priv_b3: "In-App Purchases: Processed securely by Apple StoreKit. We never access or store your payment information.",
+        disclaimer_title: "Disclaimer",
+        disc_b1: "\"As Is\" & No Warranty: CatLock is provided on an \"as is\" and \"as available\" basis without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose, or uninterrupted/error-free operation.",
+        disc_b2: "macOS Sandbox & Hardware Key Limits: To comply with Apple Mac App Store sandbox security rules, CatLock only intercepts regular keyboard and trackpad input. It cannot intercept the power button, Touch ID, force restart, brightness/volume, or other low-level system hardware keys, and does not replace human supervision of pets or devices.",
+        disc_b3: "Device Cleaning & Pet Physical Safety: When using pure-black Screen Clean mode to wipe your display or keyboard, follow Apple's official hardware cleaning guidelines (avoid liquid ingress and corrosive solvents). KitSpark Studio is not liable for hardware damage, data loss, or unintended actions caused by improper cleaning, liquid spills, or pets stepping on or chewing devices.",
+        disc_b4: "Limitation of Liability: To the maximum extent permitted by applicable law, the developer is not liable for any indirect, incidental, or consequential damages (including loss of unsaved work, accidental message sends, or business interruption). In any event, the developer's total cumulative liability shall not exceed the total amount you actually paid for in-app purchases of this app.",
+        disc_b5: "In-App Purchases & Apple Standard Terms: All in-app purchase transactions, charges, and refunds are handled exclusively by the Apple App Store and governed by Apple's policies. This software is also subject to Apple's Standard End User License Agreement (Standard EULA).",
+        disc_b6: "Intellectual Property & Updates: CatLock's icons, interface, effects, and copy are owned by KitSpark Studio. The developer reserves the right to update the software and this disclaimer at any time; updates are published directly on this page. Contact: kitspark.support@gmail.com."
       },
       "ja": {
-        nav_demo: "ライブ体験", nav_features: "主な機能", nav_support: "サポート", nav_privacy: "プライバシー",
+        nav_demo: "ライブ体験", nav_features: "主な機能", nav_support: "サポート", nav_privacy: "プライバシー", nav_disclaimer: "免責事項",
         hero_pill: "macOS ネイティブ · サンドボックス対応 · 9言語",
         hero_desc: "KitSpark Studio 製。6種のスキン×5段階に進化する肉球エフェクトと 200+ 回達成の SSR レポートを楽しめる安全な防猫・お掃除ツール。",
         cta_try: "5段階エフェクト体験", cta_support: "サポート・規約",
@@ -622,10 +658,17 @@
         priv_intro: "KitSpark Studio はプライバシーを尊重します。CatLock は完全にオフラインで動作し、外部サーバーや解析 SDK を一切使用しません。",
         priv_b1: "安全な入力保護：ロック中のみ前面の専用ウィンドウで誤操作を遮断します。",
         priv_b2: "キーログの保存・送信なし：入力内容が保存されたりネットワーク送信されたりすることは一切ありません。",
-        priv_b3: "アプリ内課金：決済は Apple StoreKit により安全に処理されます。"
+        priv_b3: "アプリ内課金：決済は Apple StoreKit により安全に処理されます。",
+        disclaimer_title: "免責事項",
+        disc_b1: "「現状有姿」（As Is）および無保証：CatLock は「現状有姿」および「提供可能な状態」で提供され、商品性、特定目的への適合性、または中断なく／エラーなく動作することについての明示・黙示を問わず一切の保証を行いません。",
+        disc_b2: "macOS サンドボックスおよびシステムハードウェアキーの制限：Apple Mac App Store のサンドボックス安全基準に準拠するため、CatLock は通常のキーボードおよびトラックパッド入力のみを遮断します。電源ボタン、Touch ID、強制再起動、輝度／音量などのシステム低層ハードウェア機能キーは遮断できず、ペットや端末に対する人の監視を代替するものでもありません。",
+        disc_b3: "端末清掃およびペットの物理的安全に関する免責：純黒のお掃除モードで画面やキーボードを清掃する際は、Apple 公式のハードウェア清掃ガイドラインに従ってください（液体の浸入や腐食性溶剤の使用を避けてください）。不適切な清掃、液体のこぼれ、ペットの踏みつけや噛みつきによるハードウェア損傷、データ損失、誤操作について、KitSpark Studio は責任を負いません。",
+        disc_b4: "責任の制限（Limitation of Liability）：適用法が許容する最大限の範囲において、開発者は間接的・付随的・結果的損害（未保存作業の損失、誤送信、業務中断などを含む）について責任を負いません。いかなる場合も、開発者の累計賠償責任は、ユーザーが本アプリのアプリ内課金として実際に支払った総額を上限とします。",
+        disc_b5: "アプリ内課金および Apple 標準条項：すべてのアプリ内課金の取引、課金、返金は Apple App Store が一括して処理し、Apple のポリシーに従います。本ソフトウェアには Apple 標準エンドユーザーライセンス契約（Standard EULA）も適用されます。",
+        disc_b6: "知的財産および条項の更新：CatLock のアイコン、インターフェース、エフェクト、文言は KitSpark Studio に帰属します。開発者はソフトウェアおよび本免責事項を随時更新する権利を留保し、更新内容は本ページに直接掲載します。お問い合わせ：kitspark.support@gmail.com。"
       },
       "ko": {
-        nav_demo: "라이브 체험", nav_features: "주요 기능", nav_support: "고객지원", nav_privacy: "개인정보처리방침",
+        nav_demo: "라이브 체험", nav_features: "주요 기능", nav_support: "고객지원", nav_privacy: "개인정보처리방침", nav_disclaimer: "면책 조항",
         hero_pill: "macOS 네이티브 · 샌드박스 준수 · 9개 언어",
         hero_desc: "KitSpark Studio 제작. 6종 스킨 × 5단계 진화 발바닥 이펙트와 200+ SSR 오버로드 리포트를 경험하세요.",
         cta_try: "5단계 이펙트 체험", cta_support: "지원 및 개인정보",
@@ -650,10 +693,17 @@
         priv_intro: "KitSpark Studio는 사용자의 개인정보를 소중히 여깁니다. CatLock은 100% 오프라인으로 작동합니다.",
         priv_b1: "안전한 잠금: 잠금 모드가 켜져 있을 때만 전용 창 내부에서 오작동을 차단합니다.",
         priv_b2: "키 입력 기록 없음: 어떠한 키 입력도 디스크에 저장되거나 외부로 전송되지 않습니다.",
-        priv_b3: "인앱 결제: 모든 결제는 Apple StoreKit을 통해 안전하게 처리됩니다."
+        priv_b3: "인앱 결제: 모든 결제는 Apple StoreKit을 통해 안전하게 처리됩니다.",
+        disclaimer_title: "면책 조항",
+        disc_b1: "\"있는 그대로\"(As Is) 제공 및 무보증: CatLock은 \"있는 그대로\" 및 \"제공 가능한 상태\"로 제공되며, 상품성, 특정 목적 적합성, 또는 중단 없는/오류 없는 작동에 대한 명시적·묵시적 보증을 포함해 어떠한 종류의 보증도 하지 않습니다.",
+        disc_b2: "macOS 샌드박스 및 시스템 하드웨어 키 제한: Apple Mac App Store 샌드박스 보안 규정을 준수하기 위해 CatLock은 일반 키보드와 트랙패드 입력만 차단합니다. 전원 버튼, Touch ID, 강제 재시작, 밝기/음량 등 시스템 하위 하드웨어 기능 키는 차단할 수 없으며, 반려동물이나 기기에 대한 사람의 관리를 대체하지 않습니다.",
+        disc_b3: "기기 청소 및 반려동물 물리적 안전 면책: 순수 블랙 화면 청소 모드로 디스플레이나 키보드를 닦을 때는 Apple 공식 하드웨어 청소 가이드라인을 따르세요(액체 유입 및 부식성 용제 사용을 피하세요). 부적절한 청소, 액체 유출, 반려동물의 밟기나 물어뜯기로 인한 하드웨어 손상, 데이터 손실 또는 오작동에 대해 KitSpark Studio는 책임을 지지 않습니다.",
+        disc_b4: "책임의 제한(Limitation of Liability): 관련 법이 허용하는 최대 범위 내에서, 개발자는 간접적·부수적·결과적 손해(저장되지 않은 작업 손실, 실수로 메시지 전송, 업무 중단 등 포함)에 대해 책임을 지지 않습니다. 어떠한 경우에도 개발자의 누적 배상 책임은 사용자가 본 앱의 인앱 결제에 실제 지불한 총액을 초과하지 않습니다.",
+        disc_b5: "인앱 결제 및 Apple 표준 약관: 모든 인앱 결제 거래, 청구 및 환불은 Apple App Store에서 일괄 처리되며 Apple 정책의 적용을 받습니다. 본 소프트웨어에는 Apple 표준 최종 사용자 라이선스 계약(Standard EULA)도 적용됩니다.",
+        disc_b6: "지적 재산권 및 조항 업데이트: CatLock의 아이콘, 인터페이스, 이펙트 및 문구는 KitSpark Studio에 귀속됩니다. 개발자는 소프트웨어와 본 면책 조항을 언제든지 업데이트할 권리를 보유하며, 업데이트는 본 페이지에 직접 게시됩니다. 문의: kitspark.support@gmail.com."
       },
       "fr": {
-        nav_demo: "Démo", nav_features: "Fonctions", nav_support: "Support", nav_privacy: "Confidentialité",
+        nav_demo: "Démo", nav_features: "Fonctions", nav_support: "Support", nav_privacy: "Confidentialité", nav_disclaimer: "Avertissement",
         hero_pill: "macOS Natif · Sandbox Sûr · 9 Langues",
         hero_desc: "Par KitSpark Studio. 6 thèmes × 5 paliers évolutifs d'effets félins et carte SSR à 200+ touches.",
         cta_try: "Essayer la démo", cta_support: "Support & Confidentialité",
@@ -678,10 +728,17 @@
         priv_intro: "CatLock fonctionne 100 % hors ligne sur votre Mac, sans serveur ni suivi.",
         priv_b1: "Verrouillage Sandbox : bloque les entrées uniquement dans la fenêtre active.",
         priv_b2: "Aucun enregistrement : aucune frappe n'est sauvegardée ni envoyée.",
-        priv_b3: "Achats intégrés : traités par Apple StoreKit."
+        priv_b3: "Achats intégrés : traités par Apple StoreKit.",
+        disclaimer_title: "Avertissement / Clause de non-responsabilité",
+        disc_b1: "Fourniture « en l'état » (As Is) et absence de garantie : CatLock est fourni « en l'état » et « selon disponibilité », sans aucune garantie, expresse ou implicite, y compris de qualité marchande, d'adéquation à un usage particulier, ou de fonctionnement ininterrompu et sans erreur.",
+        disc_b2: "Sandbox macOS et limites des touches matérielles système : pour respecter les règles de sécurité Sandbox du Mac App Store, CatLock n'intercepte que les entrées clavier et trackpad ordinaires. Il ne peut pas intercepter le bouton d'alimentation, Touch ID, le redémarrage forcé, la luminosité/le volume ni d'autres touches matérielles système de bas niveau, et ne remplace pas la surveillance humaine des animaux ou des appareils.",
+        disc_b3: "Nettoyage de l'appareil et sécurité physique des animaux : lors de l'utilisation du mode Nettoyage d'écran noir pur pour essuyer l'écran ou le clavier, suivez les directives officielles Apple de nettoyage du matériel (évitez toute infiltration de liquide et les solvants corrosifs). KitSpark Studio n'est pas responsable des dommages matériels, pertes de données ou actions involontaires causés par un nettoyage incorrect, des projections de liquide, ou le fait qu'un animal marche sur ou mâche l'appareil.",
+        disc_b4: "Limitation de responsabilité : dans la mesure maximale autorisée par la loi applicable, le développeur n'est pas responsable des dommages indirects, accessoires ou consécutifs (y compris la perte de travail non enregistré, l'envoi accidentel de messages ou l'interruption d'activité). En tout état de cause, la responsabilité cumulative du développeur ne dépasse pas le montant total effectivement payé par l'utilisateur pour les achats intégrés de cette application.",
+        disc_b5: "Achats intégrés et conditions standard Apple : toutes les transactions, facturations et remboursements d'achats intégrés sont traités exclusivement par l'App Store Apple et régis par les politiques d'Apple. Ce logiciel est également soumis au Contrat de licence utilisateur final standard d'Apple (Standard EULA).",
+        disc_b6: "Propriété intellectuelle et mises à jour : les icônes, l'interface, les effets et les textes de CatLock appartiennent à KitSpark Studio. Le développeur se réserve le droit de mettre à jour le logiciel et le présent avertissement à tout moment ; les mises à jour sont publiées directement sur cette page. Contact : kitspark.support@gmail.com."
       },
       "de": {
-        nav_demo: "Live-Demo", nav_features: "Funktionen", nav_support: "Support", nav_privacy: "Datenschutz",
+        nav_demo: "Live-Demo", nav_features: "Funktionen", nav_support: "Support", nav_privacy: "Datenschutz", nav_disclaimer: "Haftungsausschluss",
         hero_pill: "Natives macOS · Sandbox-Sicher · 9 Sprachen",
         hero_desc: "Von KitSpark Studio. 6 Skins × 5 Evolutionsstufen und eine versteckte SSR-Karte ab 200+ Tritten.",
         cta_try: "5-Stufen-Demo testen", cta_support: "Support & Datenschutz",
@@ -706,10 +763,17 @@
         priv_intro: "CatLock läuft zu 100 % offline auf Ihrem Mac – ohne Server oder Tracking.",
         priv_b1: "Sandbox-Schutz: Eingaben werden nur im aktiven Sperrfenster blockiert.",
         priv_b2: "Kein Keylogging: Tastenanschläge werden niemals gespeichert oder übertragen.",
-        priv_b3: "In-App-Käufe: Sicher über Apple StoreKit abgewickelt."
+        priv_b3: "In-App-Käufe: Sicher über Apple StoreKit abgewickelt.",
+        disclaimer_title: "Haftungsausschluss",
+        disc_b1: "Bereitstellung „wie besehen“ (As Is) und keine Gewährleistung: CatLock wird „wie besehen“ und „wie verfügbar“ bereitgestellt, ohne jegliche ausdrückliche oder stillschweigende Gewährleistung, einschließlich der Marktgängigkeit, der Eignung für einen bestimmten Zweck oder eines unterbrechungs-/fehlerfreien Betriebs.",
+        disc_b2: "macOS-Sandbox und Grenzen systemseitiger Hardwaretasten: Zur Einhaltung der Sandbox-Sicherheitsregeln des Apple Mac App Store fängt CatLock nur reguläre Tastatur- und Trackpad-Eingaben ab. Die Ein-/Aus-Taste, Touch ID, erzwungener Neustart, Helligkeit/Lautstärke und andere systemnahe Hardwaretasten können nicht abgefangen werden; die App ersetzt keine menschliche Aufsicht über Haustiere oder Geräte.",
+        disc_b3: "Gerätepflege und physische Sicherheit von Haustieren: Beim Reinigen von Display oder Tastatur im tiefschwarzen Bildschirmreinigungsmodus folgen Sie bitte den offiziellen Apple-Reinigungsrichtlinien (kein Eindringen von Flüssigkeiten, keine ätzenden Lösungsmittel). KitSpark Studio haftet nicht für Hardware schäden, Datenverlust oder Fehlbedienungen durch unsachgemäße Reinigung, Flüssigkeitsverschüttung oder durch Treten/Kauen von Haustieren.",
+        disc_b4: "Haftungsbeschränkung (Limitation of Liability): Soweit gesetzlich zulässig, haftet der Entwickler nicht für indirekte, Neben- oder Folgeschäden (einschließlich Verlust nicht gespeicherter Arbeit, versehentlichem Senden von Nachrichten oder Betriebsunterbrechung). In jedem Fall ist die kumulative Haftung des Entwicklers auf den Betrag begrenzt, den Sie tatsächlich für In-App-Käufe dieser App gezahlt haben.",
+        disc_b5: "In-App-Käufe und Apple-Standardbedingungen: Alle In-App-Käufe, Abbuchungen und Rückerstattungen werden ausschließlich über den Apple App Store abgewickelt und unterliegen den Apple-Richtlinien. Für diese Software gilt zudem die Standard-Endbenutzer-Lizenzvereinbarung von Apple (Standard EULA).",
+        disc_b6: "Geistiges Eigentum und Aktualisierungen: Symbole, Oberfläche, Effekte und Texte von CatLock gehören KitSpark Studio. Der Entwickler behält sich vor, die Software und diesen Haftungsausschluss jederzeit zu aktualisieren; Aktualisierungen werden direkt auf dieser Seite veröffentlicht. Kontakt: kitspark.support@gmail.com."
       },
       "ru": {
-        nav_demo: "Демо", nav_features: "Функции", nav_support: "Поддержка", nav_privacy: "Приватность",
+        nav_demo: "Демо", nav_features: "Функции", nav_support: "Поддержка", nav_privacy: "Приватность", nav_disclaimer: "Отказ от ответственности",
         hero_pill: "Нативное macOS · Sandbox · 9 языков",
         hero_desc: "От KitSpark Studio. 6 скинов × 5 стадий эволюции эффектов и секретная SSR-карта при 200+ нажатиях.",
         cta_try: "Попробовать 5 стадий", cta_support: "Поддержка и приватность",
@@ -734,10 +798,17 @@
         priv_intro: "CatLock работает полностью офлайн на вашем Mac без серверов и трекеров.",
         priv_b1: "Sandbox-блокировка: ввод перехватывается только внутри активного окна блокировки.",
         priv_b2: "Без кейлоггинга: нажатия никогда не сохраняются на диск и не отправляются в сеть.",
-        priv_b3: "Покупки: безопасно обрабатываются через Apple StoreKit."
+        priv_b3: "Покупки: безопасно обрабатываются через Apple StoreKit.",
+        disclaimer_title: "Отказ от ответственности",
+        disc_b1: "Предоставление «как есть» (As Is) и отсутствие гарантий: CatLock предоставляется «как есть» и «по мере доступности» без каких-либо явных или подразумеваемых гарантий, включая товарную пригодность, пригодность для определённой цели или бесперебойную/безошибочную работу.",
+        disc_b2: "Ограничения песочницы macOS и системных аппаратных клавиш: для соблюдения правил безопасности песочницы Mac App Store CatLock перехватывает только обычный ввод с клавиатуры и трекпада. Он не может перехватить кнопку питания, Touch ID, принудительную перезагрузку, яркость/громкость и другие низкоуровневые системные аппаратные клавиши и не заменяет присмотр человека за питомцами или устройствами.",
+        disc_b3: "Очистка устройства и физическая безопасность питомцев: при использовании режима чистки экрана (чисто чёрный фон) для протирки дисплея или клавиатуры следуйте официальным рекомендациям Apple по очистке оборудования (избегайте попадания жидкости и коррозионных растворителей). KitSpark Studio не несёт ответственности за повреждение оборудования, потерю данных или непреднамеренные действия, вызванные неправильной очисткой, пролитием жидкости либо тем, что питомец наступил на устройство или погрыз его.",
+        disc_b4: "Ограничение ответственности (Limitation of Liability): в максимальной степени, допускаемой применимым правом, разработчик не несёт ответственности за любые косвенные, побочные или последующие убытки (включая потерю несохранённой работы, случайную отправку сообщений или перерыв в деятельности). В любом случае совокупная ответственность разработчика не превышает сумму, фактически уплаченную вами за внутриигровые покупки этого приложения.",
+        disc_b5: "Встроенные покупки и стандартные условия Apple: все транзакции, списания и возвраты встроенных покупок обрабатываются исключительно Apple App Store и регулируются политиками Apple. К этому ПО также применяется Стандартное лицензионное соглашение конечного пользователя Apple (Standard EULA).",
+        disc_b6: "Интеллектуальная собственность и обновления условий: значки, интерфейс, эффекты и тексты CatLock принадлежат KitSpark Studio. Разработчик сохраняет право в любое время обновлять ПО и настоящий отказ от ответственности; обновления публикуются непосредственно на этой странице. Контакт: kitspark.support@gmail.com."
       },
       "es": {
-        nav_demo: "Demo", nav_features: "Funciones", nav_support: "Soporte", nav_privacy: "Privacidad",
+        nav_demo: "Demo", nav_features: "Funciones", nav_support: "Soporte", nav_privacy: "Privacidad", nav_disclaimer: "Descargo de responsabilidad",
         hero_pill: "macOS Nativo · Sandbox Seguro · 9 Idiomas",
         hero_desc: "De KitSpark Studio. 6 diseños × 5 etapas evolutivas y una tarjeta SSR oculta al llegar a 200+ pisadas.",
         cta_try: "Probar 5 Etapas", cta_support: "Soporte y Privacidad",
@@ -762,7 +833,14 @@
         priv_intro: "CatLock funciona 100 % sin conexión en tu Mac, sin servidores ni rastreadores.",
         priv_b1: "Bloqueo Sandbox: solo actúa dentro de la ventana activa de bloqueo.",
         priv_b2: "Sin registro de teclas: las pulsaciones nunca se guardan ni se envían por Internet.",
-        priv_b3: "Compras dentro de la app: procesadas de forma segura por Apple StoreKit."
+        priv_b3: "Compras dentro de la app: procesadas de forma segura por Apple StoreKit.",
+        disclaimer_title: "Descargo de responsabilidad",
+        disc_b1: "Suministro «tal cual» (As Is) y sin garantías: CatLock se ofrece «tal cual» y «según disponibilidad», sin garantías de ningún tipo, expresas o implícitas, incluidas la comerciabilidad, la idoneidad para un fin concreto o el funcionamiento ininterrumpido y sin errores.",
+        disc_b2: "Sandbox de macOS y límites de teclas de hardware del sistema: para cumplir las normas de seguridad del Sandbox de Mac App Store, CatLock solo intercepta la entrada habitual de teclado y trackpad. No puede interceptar el botón de encendido, Touch ID, el reinicio forzado, el brillo/volumen u otras teclas de hardware de bajo nivel del sistema, y no sustituye la supervisión humana de mascotas o dispositivos.",
+        disc_b3: "Limpieza del dispositivo y seguridad física de las mascotas: al usar el modo de limpieza de pantalla en negro puro para limpiar la pantalla o el teclado, siga las directrices oficiales de Apple para la limpieza de hardware (evite la entrada de líquidos y los disolventes corrosivos). KitSpark Studio no se responsabiliza de daños de hardware, pérdida de datos o acciones involuntarias causadas por una limpieza inadecuada, derrames de líquido, o por que una mascota pise o muerda el dispositivo.",
+        disc_b4: "Limitación de responsabilidad (Limitation of Liability): en la máxima medida permitida por la ley aplicable, el desarrollador no responde de daños indirectos, incidentales o consecuentes (incluida la pérdida de trabajo no guardado, el envío accidental de mensajes o la interrupción del negocio). En ningún caso la responsabilidad acumulada del desarrollador excederá el importe total que usted haya pagado realmente por las compras dentro de esta app.",
+        disc_b5: "Compras dentro de la app y condiciones estándar de Apple: todas las transacciones, cargos y reembolsos de compras dentro de la app son gestionados exclusivamente por Apple App Store y se rigen por las políticas de Apple. Este software también está sujeto al Acuerdo de licencia de usuario final estándar de Apple (Standard EULA).",
+        disc_b6: "Propiedad intelectual y actualizaciones: los iconos, la interfaz, los efectos y los textos de CatLock pertenecen a KitSpark Studio. El desarrollador se reserva el derecho de actualizar el software y este descargo en cualquier momento; las actualizaciones se publican directamente en esta página. Contacto: kitspark.support@gmail.com."
       }
     };
 
