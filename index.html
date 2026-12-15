@@ -108,20 +108,39 @@
       -webkit-text-fill-color: transparent;
     }
     .hero p { color: var(--muted); font-size: 17px; max-width: 680px; margin: 0 auto 28px; }
-    .hero-actions { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
-    .btn-primary {
-      background: linear-gradient(135deg, var(--cyan), #38b6ff);
+    .hero-actions {
+      display: flex; justify-content: center; align-items: center;
+      gap: 10px; flex-wrap: nowrap;
+    }
+    .btn-mas {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      background: linear-gradient(135deg, #ffffff 0%, #e8ecf4 45%, #cfd8e6 100%);
       color: #0b0d10; font-weight: 700; font-size: 14px;
-      padding: 11px 22px; border-radius: 11px; border: none; cursor: pointer;
+      padding: 11px 20px; border-radius: 11px; border: 1px solid rgba(255,255,255,0.55);
+      box-shadow: 0 10px 28px rgba(0, 240, 255, 0.18), 0 4px 14px rgba(0,0,0,0.35);
+      cursor: pointer; white-space: nowrap;
       transition: transform 0.15s, box-shadow 0.2s;
     }
-    .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 8px 24px rgba(0,240,255,0.28); text-decoration: none; }
-    .btn-ghost {
-      background: rgba(255,255,255,0.05); color: var(--text);
-      border: 1px solid var(--border); font-weight: 600; font-size: 14px;
-      padding: 11px 22px; border-radius: 11px; cursor: pointer;
+    .btn-mas svg { flex-shrink: 0; }
+    .btn-mas:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 14px 32px rgba(0, 240, 255, 0.28), 0 6px 16px rgba(0,0,0,0.4);
+      text-decoration: none;
     }
-    .btn-ghost:hover { background: rgba(255,255,255,0.1); text-decoration: none; }
+    .btn-secondary {
+      display: inline-flex; align-items: center; justify-content: center;
+      background: rgba(255,255,255,0.05); color: var(--text);
+      border: 1px solid var(--border); font-weight: 600; font-size: 13px;
+      padding: 11px 16px; border-radius: 11px; cursor: pointer; white-space: nowrap;
+      transition: background 0.15s, border-color 0.15s;
+    }
+    .btn-secondary:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.18); text-decoration: none; }
+    @media (max-width: 720px) {
+      .hero-actions { gap: 8px; }
+      .btn-mas { font-size: 12px; padding: 10px 12px; gap: 6px; }
+      .btn-mas svg { width: 14px; height: 14px; }
+      .btn-secondary { font-size: 12px; padding: 10px 11px; }
+    }
 
     /* 交互式 Mac 演示台（与软件实际效果 1:1 同步） */
     .demo-section { padding: 20px 0 64px; }
@@ -394,8 +413,14 @@
       <h1>CatLock</h1>
       <p data-i18n="hero_desc">Built by KitSpark Studio. Lock your Mac keyboard and trackpad in one click to stop curious cats—or wipe your screen spotless—with 6 skins × 5 evolving VFX stages and zero clutter.</p>
       <div class="hero-actions">
-        <a href="#demo" class="btn-primary" data-i18n="cta_try">Try 5-Stage Live Demo</a>
-        <a href="#support" class="btn-ghost" data-i18n="cta_support">Support &amp; Privacy</a>
+        <a href="https://apps.apple.com/app/id6836412977" class="btn-mas" target="_blank" rel="noopener noreferrer">
+          <svg width="15" height="18" viewBox="0 0 384 512" aria-hidden="true" focusable="false">
+            <path fill="currentColor" d="M318.7 268.7c-.2-36.7 30.2-54.8 31.5-55.7-17.1-25.1-43.7-28.5-53.1-28.9-22.6-2.3-44.1 13.4-55.5 13.4-11.4 0-29.1-13.1-47.9-12.7-24.6.4-47.4 14.3-60.1 36.4-25.7 44.5-6.6 110.3 18.4 146.4 12.2 17.7 26.7 37.5 45.7 36.8 18.3-.7 25.2-11.8 47.3-11.8s28.4 11.8 47.9 11.4c19.8-.4 32.3-18 44.4-35.8 14-20.4 19.8-40.1 20.1-41.1-.4-.2-38.5-14.8-38.7-58.4zm-12.9-192.2c10.2-12.3 17.1-29.4 15.2-46.5-14.7.6-32.4 9.8-42.9 22.1-9.4 10.9-17.6 28.4-15.4 45.1 16.3 1.3 32.9-8.2 43.1-20.7z"/>
+          </svg>
+          <span data-i18n="cta_download">Download on the Mac App Store</span>
+        </a>
+        <a href="#demo" class="btn-secondary" data-i18n="cta_try">Try 5-Stage Live Demo</a>
+        <a href="#support" class="btn-secondary" data-i18n="cta_support">Support &amp; Privacy</a>
       </div>
     </section>
 
@@ -522,7 +547,7 @@
   </main>
 
   <footer>
-    <div class="container">© 2026 KitSpark Studio · CatLock · <a href="#disclaimer" data-i18n="nav_disclaimer">Disclaimer</a> · <a href="mailto:kitspark.support@gmail.com">kitspark.support@gmail.com</a></div>
+    <div class="container">© 2026 KitSpark Studio · CatLock · <a href="https://apps.apple.com/app/id6836412977" target="_blank" rel="noopener noreferrer">Mac App Store</a> · <a href="#disclaimer" data-i18n="nav_disclaimer">Disclaimer</a> · <a href="mailto:kitspark.support@gmail.com">kitspark.support@gmail.com</a></div>
   </footer>
 
   <script>
@@ -531,7 +556,7 @@
         nav_demo: "互动演示", nav_features: "核心功能", nav_support: "技术支持", nav_privacy: "隐私政策", nav_disclaimer: "免责声明",
         hero_pill: "macOS 原生菜单栏工具 · 沙盒安全合规 · 支持 9 国语言",
         hero_desc: "由 KitSpark Studio 出品。一键锁死 Mac 键盘与触控板，防主子乱踩、纯黑擦屏、看剧零遮挡，支持 6 款皮肤 × 5 阶进化特效与 SSR 战报。",
-        cta_try: "在线试玩 5 阶特效", cta_support: "技术支持与隐私政策",
+        cta_download: "前往 Mac App Store 下载", cta_try: "在线试玩 5 阶特效", cta_support: "技术支持与隐私政策",
         demo_bar_title: "CatLock 互动演示 — 选择皮肤并点击按键体验 5 阶段进化",
         mode_standard: "普通防猫模式", mode_minimal: "无遮挡沉浸模式", mode_clean: "纯黑擦屏模式",
         skin_snow: "经典白爪", skin_pink: "粉嫩肉垫", skin_cyber: "赛博霓虹", skin_ginger: "大橘元气", skin_gold: "招财金爪", skin_frost: "冰晶蓝爪",
@@ -566,7 +591,7 @@
         nav_demo: "互動體驗", nav_features: "核心功能", nav_support: "技術支援", nav_privacy: "隱私權政策", nav_disclaimer: "免責聲明",
         hero_pill: "macOS 原生選單列工具 · 沙盒安全合規 · 支援 9 國語言",
         hero_desc: "由 KitSpark Studio 打造。一鍵鎖定 Mac 鍵盤與觸控板，防貓咪誤踩、純黑擦螢幕、追劇零遮擋，支援 6 款造型 × 5 階進化特效。",
-        cta_try: "線上試玩 5 階特效", cta_support: "技術支援與隱私權",
+        cta_download: "前往 Mac App Store 下載", cta_try: "線上試玩 5 階特效", cta_support: "技術支援與隱私權",
         demo_bar_title: "CatLock 互動預覽 — 選擇造型並點擊按鍵體驗 5 階段進化",
         mode_standard: "一般防貓模式", mode_minimal: "無遮擋沉浸模式", mode_clean: "純黑擦螢幕模式",
         skin_snow: "經典白掌", skin_pink: "粉嫩肉球", skin_cyber: "賽博霓虹", skin_ginger: "橘貓元氣", skin_gold: "招財金掌", skin_frost: "冰晶藍掌",
@@ -601,7 +626,7 @@
         nav_demo: "Live Demo", nav_features: "Features", nav_support: "Support", nav_privacy: "Privacy", nav_disclaimer: "Disclaimer",
         hero_pill: "macOS Native Utility · Sandbox Safe · 9 Languages",
         hero_desc: "Built by KitSpark Studio. Lock your Mac keyboard and trackpad in one click with 6 skins × 5 evolving VFX stages and an SSR 200+ overload card.",
-        cta_try: "Try 5-Stage Demo", cta_support: "Support & Privacy",
+        cta_download: "Download on the Mac App Store", cta_try: "Try 5-Stage Demo", cta_support: "Support & Privacy",
         demo_bar_title: "CatLock Live Preview — Pick a skin & click keys to evolve through 5 stages",
         mode_standard: "Standard Cat Lock", mode_minimal: "Stealth Mode", mode_clean: "Screen Clean",
         skin_snow: "Classic White", skin_pink: "Pink Jelly", skin_cyber: "Cyber Neon", skin_ginger: "Ginger Tabby", skin_gold: "Lucky Gold", skin_frost: "Frost Crystal",
@@ -636,7 +661,7 @@
         nav_demo: "ライブ体験", nav_features: "主な機能", nav_support: "サポート", nav_privacy: "プライバシー", nav_disclaimer: "免責事項",
         hero_pill: "macOS ネイティブ · サンドボックス対応 · 9言語",
         hero_desc: "KitSpark Studio 製。6種のスキン×5段階に進化する肉球エフェクトと 200+ 回達成の SSR レポートを楽しめる安全な防猫・お掃除ツール。",
-        cta_try: "5段階エフェクト体験", cta_support: "サポート・規約",
+        cta_download: "Mac App Store でダウンロード", cta_try: "5段階エフェクト体験", cta_support: "サポート・規約",
         demo_bar_title: "CatLock ライブ体験 — スキンを選んでキーを押し 5 段階進化を確認",
         mode_standard: "通常ねこロック", mode_minimal: "ステルス鑑賞モード", mode_clean: "画面お掃除モード",
         skin_snow: "クラシック白", skin_pink: "桜ピンク", skin_cyber: "サイバー", skin_ginger: "茶トラ", skin_gold: "招き猫金", skin_frost: "氷晶ブルー",
@@ -671,7 +696,7 @@
         nav_demo: "라이브 체험", nav_features: "주요 기능", nav_support: "고객지원", nav_privacy: "개인정보처리방침", nav_disclaimer: "면책 조항",
         hero_pill: "macOS 네이티브 · 샌드박스 준수 · 9개 언어",
         hero_desc: "KitSpark Studio 제작. 6종 스킨 × 5단계 진화 발바닥 이펙트와 200+ SSR 오버로드 리포트를 경험하세요.",
-        cta_try: "5단계 이펙트 체험", cta_support: "지원 및 개인정보",
+        cta_download: "Mac App Store에서 다운로드", cta_try: "5단계 이펙트 체험", cta_support: "지원 및 개인정보",
         demo_bar_title: "CatLock 라이브 체험 — 스킨을 고르고 키를 눌러 5단계 진화를 확인하세요",
         mode_standard: "일반 고양이 잠금", mode_minimal: "클린 화면 모드", mode_clean: "화면 청소 모드",
         skin_snow: "화이트", skin_pink: "핑크 젤리", skin_cyber: "사이버", skin_ginger: "치즈냥", skin_gold: "골드", skin_frost: "얼음 결정",
@@ -706,7 +731,7 @@
         nav_demo: "Démo", nav_features: "Fonctions", nav_support: "Support", nav_privacy: "Confidentialité", nav_disclaimer: "Avertissement",
         hero_pill: "macOS Natif · Sandbox Sûr · 9 Langues",
         hero_desc: "Par KitSpark Studio. 6 thèmes × 5 paliers évolutifs d'effets félins et carte SSR à 200+ touches.",
-        cta_try: "Essayer la démo", cta_support: "Support & Confidentialité",
+        cta_download: "Télécharger sur le Mac App Store", cta_try: "Essayer la démo", cta_support: "Support & Confidentialité",
         demo_bar_title: "Aperçu CatLock — Choisissez un thème et testez les 5 paliers",
         mode_standard: "Mode Chat Standard", mode_minimal: "Mode Furtif", mode_clean: "Nettoyage d'écran",
         skin_snow: "Blanc", skin_pink: "Rose", skin_cyber: "Cyber", skin_ginger: "Roux", skin_gold: "Or", skin_frost: "Glace",
@@ -741,7 +766,7 @@
         nav_demo: "Live-Demo", nav_features: "Funktionen", nav_support: "Support", nav_privacy: "Datenschutz", nav_disclaimer: "Haftungsausschluss",
         hero_pill: "Natives macOS · Sandbox-Sicher · 9 Sprachen",
         hero_desc: "Von KitSpark Studio. 6 Skins × 5 Evolutionsstufen und eine versteckte SSR-Karte ab 200+ Tritten.",
-        cta_try: "5-Stufen-Demo testen", cta_support: "Support & Datenschutz",
+        cta_download: "Im Mac App Store laden", cta_try: "5-Stufen-Demo testen", cta_support: "Support & Datenschutz",
         demo_bar_title: "CatLock Live-Vorschau — Skin wählen & 5 Stufen testen",
         mode_standard: "Standard-Katzenschutz", mode_minimal: "Unsichtbarer Modus", mode_clean: "Bildschirmreinigung",
         skin_snow: "Weiß", skin_pink: "Rosa", skin_cyber: "Cyber", skin_ginger: "Tiger", skin_gold: "Gold", skin_frost: "Eis",
@@ -776,7 +801,7 @@
         nav_demo: "Демо", nav_features: "Функции", nav_support: "Поддержка", nav_privacy: "Приватность", nav_disclaimer: "Отказ от ответственности",
         hero_pill: "Нативное macOS · Sandbox · 9 языков",
         hero_desc: "От KitSpark Studio. 6 скинов × 5 стадий эволюции эффектов и секретная SSR-карта при 200+ нажатиях.",
-        cta_try: "Попробовать 5 стадий", cta_support: "Поддержка и приватность",
+        cta_download: "Загрузить в Mac App Store", cta_try: "Попробовать 5 стадий", cta_support: "Поддержка и приватность",
         demo_bar_title: "Предпросмотр CatLock — выберите скин и испытайте 5 стадий",
         mode_standard: "Обычный режим", mode_minimal: "Невидимый режим", mode_clean: "Очистка экрана",
         skin_snow: "Белый", skin_pink: "Розовый", skin_cyber: "Кибер", skin_ginger: "Рыжий", skin_gold: "Золото", skin_frost: "Лёд",
@@ -811,7 +836,7 @@
         nav_demo: "Demo", nav_features: "Funciones", nav_support: "Soporte", nav_privacy: "Privacidad", nav_disclaimer: "Descargo de responsabilidad",
         hero_pill: "macOS Nativo · Sandbox Seguro · 9 Idiomas",
         hero_desc: "De KitSpark Studio. 6 diseños × 5 etapas evolutivas y una tarjeta SSR oculta al llegar a 200+ pisadas.",
-        cta_try: "Probar 5 Etapas", cta_support: "Soporte y Privacidad",
+        cta_download: "Descargar en el Mac App Store", cta_try: "Probar 5 Etapas", cta_support: "Soporte y Privacidad",
         demo_bar_title: "Vista previa CatLock — Elige diseño y prueba las 5 etapas",
         mode_standard: "Modo Gato Estándar", mode_minimal: "Modo Silencioso", mode_clean: "Limpieza Pantalla",
         skin_snow: "Blanca", skin_pink: "Rosa", skin_cyber: "Ciber", skin_ginger: "Naranja", skin_gold: "Oro", skin_frost: "Hielo",
