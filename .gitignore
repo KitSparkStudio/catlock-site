@@ -1,0 +1,14 @@
+
+# >>> AIStudioHub managed
+DerivedData/
+.build/
+build/
+node_modules/
+.DS_Store
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcuserstate
+.swiftpm/
+Pods/
+dist/
+.next/
